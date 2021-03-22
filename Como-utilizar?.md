@@ -31,7 +31,7 @@ Ao abrir a janela de selecionar o tipo de projeto, busque por DevComputaria e se
 
 Defina o nome do seu projeto/solução e clique para criar. 
 
-![image](https://user-images.githubusercontent.com/135553/112064327-8b3b8180-8b41-11eb-8abd-feca912110df.png)
+![image](https://user-images.githubusercontent.com/135553/112064855-672c7000-8b42-11eb-8fc4-55c168447b4d.png)
 
 
 Com isto seu projeto será criado com a estrutura do Api.Boilerplate do DevComputaria.
