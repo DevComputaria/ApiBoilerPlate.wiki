@@ -27,6 +27,7 @@ Na tela a seguir, selecione qual o Nome, descrição, imagem de icone e imagem d
 Ao clicar para finalizar o seu projeto será exportado em `.ZIP` para a sua pasta de templates exportados.
 
 **Importante!!!**
+
 Repita o processo acima para cada um dos projetos da sua solução!
 
 
